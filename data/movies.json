@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "titanic",
+    "genre": "drama",
+    "year": 1999,
+    "rating": 9.9
+  },
+  {
+    "id": 2,
+    "title": "inception",
+    "genre": "fantasy",
+    "year": 2010,
+    "rating": 7.8
+  }
+]
